@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pick Up Here</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Pick Up Here</h1>
+    <p class="intro">Tell your future self where to start.</p>
+
+    <form id="note-form">
+      <label for="note">What will you do first when you come back?</label>
+      <textarea id="note" rows="4" maxlength="240" required placeholder="e.g. Open style.css and make the heading blue."></textarea>
+      <button type="submit">Leave a note</button>
+    </form>
+
+    <section id="saved-note" aria-labelledby="saved-heading" hidden>
+      <h2 id="saved-heading">Your next step</h2>
+      <p id="next-step"></p>
+      <button id="start" type="button">I’ve started</button>
+    </section>
+
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
